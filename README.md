@@ -6,7 +6,7 @@
 
 <h4 align="center">
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,354 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,920 | 🐛 103 | 📅 2026-09-02
 [![Pull Requests Welcome](https://img.shields.io/badge/Pull%20Requests-welcome-brightgreen.svg?logo=github)](https://github.com/janosh/awesome-sveltekit/pulls)
 [![CI](https://github.com/janosh/awesome-sveltekit/actions/workflows/ci.yml/badge.svg)](https://github.com/janosh/awesome-sveltekit/actions/workflows/ci.yml)
 
@@ -19,99 +19,99 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
 ## Sites
 
 1. **[Open WebUI](https://openwebui.com)** 
-   \[[code](https://github.com/open-webui/open-webui) ⭐ 159,730 | 🐛 252 | 🌐 Svelte | 📅 2026-11-27] 
+   \[[code](https://github.com/open-webui/open-webui) ⭐ 159,816 | 🐛 383 | 🌐 Svelte | 📅 2026-11-27] 
    [ <img src="https://img.shields.io/github/stars/open-webui/open-webui?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/open-webui/open-webui) ⭐ 159,730 | 🐛 252 | 🌐 Svelte | 📅 2026-11-27
+   ](https://github.com/open-webui/open-webui) ⭐ 159,816 | 🐛 383 | 🌐 Svelte | 📅 2026-11-27
 
    User-friendly AI Interface (Supports Ollama, OpenAI API, ...)<br>
 
    uses: [highlight.js], [MarkedJS], [KaTeX], [TypeScript], [Tailwind]
 
 2. **[Immich](https://immich.app)** 
-   \[[code](https://github.com/immich-app/immich) ⭐ 120,343 | 🐛 672 | 🌐 TypeScript | 📅 2026-11-28] 
+   \[[code](https://github.com/immich-app/immich) ⭐ 120,454 | 🐛 677 | 🌐 TypeScript | 📅 2026-11-29] 
    [ <img src="https://img.shields.io/github/stars/immich-app/immich?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/immich-app/immich) ⭐ 120,343 | 🐛 672 | 🌐 TypeScript | 📅 2026-11-28
+   ](https://github.com/immich-app/immich) ⭐ 120,454 | 🐛 677 | 🌐 TypeScript | 📅 2026-11-29
 
    Self-hosted photo and video backup solution directly from your mobile phone.<br>
 
    uses: [NestJS], [TypeScript], [Tailwind], [Flutter], [Python]
 
 3. **[cobalt](https://cobalt.tools)** 
-   \[[code](https://github.com/imputnet/cobalt/tree/main/web) ⭐ 47,537 | 🐛 298 | 🌐 Svelte | 📅 2026-04-06] 
+   \[[code](https://github.com/imputnet/cobalt/tree/main/web) ⭐ 47,630 | 🐛 298 | 🌐 Svelte | 📅 2026-04-06] 
    [ <img src="https://img.shields.io/github/stars/imputnet/cobalt?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/imputnet/cobalt) ⭐ 47,537 | 🐛 298 | 🌐 Svelte | 📅 2026-04-06
+   ](https://github.com/imputnet/cobalt) ⭐ 47,630 | 🐛 298 | 🌐 Svelte | 📅 2026-04-06
 
    Ad-free, tracker-free media downloader. Paste a link from YouTube, TikTok, SoundCloud and many more and get the file, with in-browser remuxing via WebAssembly.<br>
 
    uses: [TypeScript], [MDsveX], [FFmpeg], [WASM], [Docker]
 
 4. **[Official SvelteKit docs](https://svelte.dev/docs/kit)** 
-   \[[code](https://github.com/sveltejs/kit/tree/main/documentation/docs) ⭐ 20,931 | 🐛 938 | 🌐 JavaScript | 📅 2026-11-27] 
+   \[[code](https://github.com/sveltejs/kit/tree/main/documentation/docs) ⭐ 20,931 | 🐛 930 | 🌐 JavaScript | 📅 2026-11-29] 
    [ <img src="https://img.shields.io/github/stars/sveltejs/kit?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/sveltejs/kit) ⭐ 20,931 | 🐛 938 | 🌐 JavaScript | 📅 2026-11-27
+   ](https://github.com/sveltejs/kit) ⭐ 20,931 | 🐛 930 | 🌐 JavaScript | 📅 2026-11-29
 
    The fastest way to build Svelte apps.<br>
 
    uses: [Netlify], [PNPM]
 
 5. **[Windmill](https://app.windmill.dev)** 
-   \[[code](https://github.com/windmill-labs/windmill/blob/-/frontend) ⭐ 18,755 | 🐛 861 | 🌐 Rust | 📅 2026-11-28] 
+   \[[code](https://github.com/windmill-labs/windmill/blob/-/frontend) ⭐ 18,771 | 🐛 866 | 🌐 Rust | 📅 2026-11-29] 
    [ <img src="https://img.shields.io/github/stars/windmill-labs/windmill?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/windmill-labs/windmill) ⭐ 18,755 | 🐛 861 | 🌐 Rust | 📅 2026-11-28
+   ](https://github.com/windmill-labs/windmill) ⭐ 18,771 | 🐛 866 | 🌐 Rust | 📅 2026-11-29
 
    An OSS developer platform to build multi-step automations and internal apps from minimal Python and TypeScript scripts.<br>
 
    uses: [TypeScript], [Tailwind], [cssnano], [Cypress], [PostCSS], [svelte-highlight], [svelte-markdown]
 
 6. **[Harper](https://writewithharper.com)** 
-   \[[code](https://github.com/Automattic/harper/tree/master/packages/web) ⭐ 18,020 | 🐛 1,115 | 🌐 Rust | 📅 2026-11-28] 
+   \[[code](https://github.com/Automattic/harper/tree/master/packages/web) ⭐ 18,040 | 🐛 1,123 | 🌐 Rust | 📅 2026-11-28] 
    [ <img src="https://img.shields.io/github/stars/Automattic/harper?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/Automattic/harper) ⭐ 18,020 | 🐛 1,115 | 🌐 Rust | 📅 2026-11-28
+   ](https://github.com/Automattic/harper) ⭐ 18,040 | 🐛 1,123 | 🌐 Rust | 📅 2026-11-28
 
    Offline, privacy-first grammar checker for the web, editors and browsers. Its Rust core compiles to WebAssembly, so the site's live editor checks text without sending it anywhere.<br>
 
    uses: [Rust], [WASM], [TypeScript], [Tailwind], [Drizzle], [Chart.js]
 
 7. **[WebVM](https://webvm.io)** 
-   \[[code](https://github.com/leaningtech/webvm) ⭐ 17,500 | 🐛 13 | 🌐 Svelte | 📅 2026-11-27] 
+   \[[code](https://github.com/leaningtech/webvm) ⭐ 17,503 | 🐛 13 | 🌐 Svelte | 📅 2026-11-27] 
    [ <img src="https://img.shields.io/github/stars/leaningtech/webvm?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/leaningtech/webvm) ⭐ 17,500 | 🐛 13 | 🌐 Svelte | 📅 2026-11-27
+   ](https://github.com/leaningtech/webvm) ⭐ 17,503 | 🐛 13 | 🌐 Svelte | 📅 2026-11-27
 
    A full Linux virtual machine that runs entirely in the browser, with an x86 JIT compiled to WebAssembly, a terminal, a persistent disk and Tailscale networking.<br>
 
    uses: [CheerpX], [WASM], [xterm.js], [Tailwind]
 
 8. **[VERT](https://vert.sh)** 
-   \[[code](https://github.com/VERT-sh/VERT) ⭐ 16,366 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27] 
+   \[[code](https://github.com/VERT-sh/VERT) ⭐ 16,372 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27] 
    [ <img src="https://img.shields.io/github/stars/VERT-sh/VERT?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/VERT-sh/VERT) ⭐ 16,366 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27
+   ](https://github.com/VERT-sh/VERT) ⭐ 16,372 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-27
 
    A file converter that converts files client-side while being completely ad-free.<br>
 
    uses: [TypeScript], [Tailwind], [Coolify], [WASM], [FFmpeg], [libvips], [Plausible]
 
 9. **[Chat UI](https://huggingface.co/chat)** 
-   \[[code](https://github.com/huggingface/chat-ui) ⭐ 11,063 | 🐛 333 | 🌐 TypeScript | 📅 2026-11-26] 
+   \[[code](https://github.com/huggingface/chat-ui) ⭐ 11,064 | 🐛 333 | 🌐 TypeScript | 📅 2026-11-26] 
    [ <img src="https://img.shields.io/github/stars/huggingface/chat-ui?logo=github" alt="GitHub stars" valign="middle">
-   ](https://github.com/huggingface/chat-ui) ⭐ 11,063 | 🐛 333 | 🌐 TypeScript | 📅 2026-11-26
+   ](https://github.com/huggingface/chat-ui) ⭐ 11,064 | 🐛 333 | 🌐 TypeScript | 📅 2026-11-26
 
    Powers the HuggingChat app. Making the community's best AI chat models available to everyone.<br>
 
    uses: [Huggingface Inference], [Huggingface Hub], [Tailwind]
 
 10. **[shadcn-svelte](https://shadcn-svelte.com)** 
-    \[[code](https://github.com/huntabyte/shadcn-svelte/tree/96e8866/docs) ⭐ 9,267 | 🐛 98 | 🌐 TypeScript | 📅 2026-11-25] 
+    \[[code](https://github.com/huntabyte/shadcn-svelte/tree/96e8866/docs) ⭐ 9,269 | 🐛 99 | 🌐 TypeScript | 📅 2026-11-25] 
     [ <img src="https://img.shields.io/github/stars/huntabyte/shadcn-svelte?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/huntabyte/shadcn-svelte) ⭐ 9,267 | 🐛 98 | 🌐 TypeScript | 📅 2026-11-25
+    ](https://github.com/huntabyte/shadcn-svelte) ⭐ 9,269 | 🐛 99 | 🌐 TypeScript | 📅 2026-11-25
 
     shadcn/ui, but for Svelte.<br>
 
     uses: [TypeScript], [Vercel], [Tailwind], [PNPM], [Changesets], [Vitest], [Prism], [MarkedJS]
 
 11. **[evidence](https://evidence.dev)** 
-    \[[code](https://github.com/evidence-dev/evidence) ⭐ 7,153 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-27] 
+    \[[code](https://github.com/evidence-dev/evidence) ⭐ 7,154 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/evidence-dev/evidence?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/evidence-dev/evidence) ⭐ 7,153 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-27
+    ](https://github.com/evidence-dev/evidence) ⭐ 7,154 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-29
 
     Evidence enables analysts to deliver a polished business intelligence system using SQL and markdown.<br>
 
@@ -127,99 +127,99 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [TypeScript], [Docker], [Tailwind], [PostCSS], [Cypress], [Husky]
 
 13. **[svgl](https://svgl.app)** 
-    \[[code](https://github.com/pheralb/svgl) ⭐ 6,427 | 🐛 332 | 🌐 TypeScript | 📅 2026-11-26] 
+    \[[code](https://github.com/pheralb/svgl) ⭐ 6,428 | 🐛 332 | 🌐 TypeScript | 📅 2026-11-26] 
     [ <img src="https://img.shields.io/github/stars/pheralb/svgl?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/pheralb/svgl) ⭐ 6,427 | 🐛 332 | 🌐 TypeScript | 📅 2026-11-26
+    ](https://github.com/pheralb/svgl) ⭐ 6,428 | 🐛 332 | 🌐 TypeScript | 📅 2026-11-26
 
     Library of optimized SVG brand logos with light and dark variants, one-click copy as SVG or framework component, and a public API.<br>
 
     uses: [TypeScript], [Tailwind], [shadcn-svelte], [Shiki]
 
 14. **[Skeleton](https://skeleton.dev)** 
-    \[[code](https://github.com/skeletonlabs/skeleton) ⭐ 6,093 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-23] 
+    \[[code](https://github.com/skeletonlabs/skeleton) ⭐ 6,092 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-23] 
     [ <img src="https://img.shields.io/github/stars/skeletonlabs/skeleton?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/skeletonlabs/skeleton) ⭐ 6,093 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-23
+    ](https://github.com/skeletonlabs/skeleton) ⭐ 6,092 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-23
 
     A fully featured web UI toolkit for Svelte + Tailwind. Supports SvelteKit, Vite, and Astro.<br>
 
     uses: [Vitest], [PostCSS], [highlight.js], [Tailwind], [TypeScript], [jsdom]
 
 15. **[Ghostty Config](https://ghostty.zerebos.com)** 
-    \[[code](https://github.com/zerebos/ghostty-config) ⭐ 4,357 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-28] 
+    \[[code](https://github.com/zerebos/ghostty-config) ⭐ 4,359 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/zerebos/ghostty-config?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/zerebos/ghostty-config) ⭐ 4,357 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-28
+    ](https://github.com/zerebos/ghostty-config) ⭐ 4,359 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-29
 
     Visual config generator for the Ghostty terminal. Pick fonts, colors, keybindings and every other option in a form with live previews, then export the file.<br>
 
     uses: [TypeScript], [Cloudflare], [Vitest]
 
 16. **[wanderer](https://wanderer.to)** 
-    \[[code](https://github.com/open-wanderer/wanderer/tree/dev/web) ⭐ 4,084 | 🐛 81 | 🌐 Go | 📅 2026-11-28] 
+    \[[code](https://github.com/open-wanderer/wanderer/tree/dev/web) ⭐ 4,087 | 🐛 87 | 🌐 Go | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/open-wanderer/wanderer?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/open-wanderer/wanderer) ⭐ 4,084 | 🐛 81 | 🌐 Go | 📅 2026-11-28
+    ](https://github.com/open-wanderer/wanderer) ⭐ 4,087 | 🐛 87 | 🌐 Go | 📅 2026-11-29
 
     Self-hosted trail database to plan, record and share hikes and bike rides on interactive maps.<br>
 
     uses: [SvelteKit], [Go], [PocketBase], [Meilisearch], [MapLibre], [Tailwind], [Three.js], [Chart.js], [Docker], [Playwright], [Vitest]
 
 17. **[AdventureLog](https://adventurelog.app)** 
-    \[[code](https://github.com/seanmorley15/adventurelog/tree/main/frontend) ⭐ 3,920 | 🐛 175 | 🌐 Python | 📅 2026-11-27] 
+    \[[code](https://github.com/seanmorley15/adventurelog/tree/main/frontend) ⭐ 3,921 | 🐛 178 | 🌐 Python | 📅 2026-11-27] 
     [ <img src="https://img.shields.io/github/stars/seanmorley15/adventurelog?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/seanmorley15/adventurelog) ⭐ 3,920 | 🐛 175 | 🌐 Python | 📅 2026-11-27
+    ](https://github.com/seanmorley15/adventurelog) ⭐ 3,921 | 🐛 178 | 🌐 Python | 📅 2026-11-27
 
     Self-hostable travel tracker and trip planner for logging visited places on a world map and planning itineraries.<br>
 
     uses: [SvelteKit], [Python], [Django], [DaisyUI], [Tailwind], [MapLibre], [GSAP], [Docker], [Playwright], [Vitest]
 
 18. **[freehire](https://freehire.me)** 
-    \[[code](https://github.com/strelov1/freehire/tree/main/web) ⭐ 3,788 | 🐛 36 | 🌐 Go | 📅 2026-11-28] 
+    \[[code](https://github.com/strelov1/freehire/tree/main/web) ⭐ 3,794 | 🐛 27 | 🌐 Go | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/strelov1/freehire?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/strelov1/freehire) ⭐ 3,788 | 🐛 36 | 🌐 Go | 📅 2026-11-28
+    ](https://github.com/strelov1/freehire) ⭐ 3,794 | 🐛 27 | 🌐 Go | 📅 2026-11-29
 
     Open-source search engine for job seekers that aggregates postings from company career pages and applicant tracking systems.<br>
 
     uses: [SvelteKit], [Go], [TypeScript], [Tailwind], [PostgreSQL], [Meilisearch], [mdsvex], [Playwright], [Vitest], [PNPM], [Docker]
 
 19. **[crates.io](https://crates.io)** 
-    \[[code](https://github.com/rust-lang/crates.io/tree/main/svelte) ⭐ 3,775 | 🐛 120 | 🌐 Rust | 📅 2026-11-28] 
+    \[[code](https://github.com/rust-lang/crates.io/tree/main/svelte) ⭐ 3,775 | 🐛 124 | 🌐 Rust | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/rust-lang/crates.io?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/rust-lang/crates.io) ⭐ 3,775 | 🐛 120 | 🌐 Rust | 📅 2026-11-28
+    ](https://github.com/rust-lang/crates.io) ⭐ 3,775 | 🐛 124 | 🌐 Rust | 📅 2026-11-29
 
     The Rust community's package registry, with crate search, docs, versions, download stats and source browsing. Its web UI was rewritten from Ember to SvelteKit.<br>
 
     uses: [Rust], [PostgreSQL], [TypeScript], [UnoCSS], [Chart.js], [Shiki], [Storybook], [Playwright], [Vitest]
 
 20. **[Svelte Material UI](https://sveltematerialui.com)** 
-    \[[code](https://github.com/hperrin/svelte-material-ui/blob/-/packages/site) ⭐ 3,444 | 🐛 72 | 🌐 SCSS | 📅 2026-10-16] 
+    \[[code](https://github.com/hperrin/svelte-material-ui/blob/-/packages/site) ⭐ 3,445 | 🐛 72 | 🌐 SCSS | 📅 2026-10-16] 
     [ <img src="https://img.shields.io/github/stars/hperrin/svelte-material-ui?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/hperrin/svelte-material-ui) ⭐ 3,444 | 🐛 72 | 🌐 SCSS | 📅 2026-10-16
+    ](https://github.com/hperrin/svelte-material-ui) ⭐ 3,445 | 🐛 72 | 🌐 SCSS | 📅 2026-10-16
 
     Svelte Material UI Components.<br>
 
     uses: [MDsveX], [TypeScript], [highlight.js], [remark], [Sass]
 
 21. **[Threlte](https://threlte.xyz)** 
-    \[[code](https://github.com/threlte/threlte/blob/-/apps/docs) ⭐ 3,367 | 🐛 67 | 🌐 Svelte | 📅 2026-11-28] 
+    \[[code](https://github.com/threlte/threlte/blob/-/apps/docs) ⭐ 3,368 | 🐛 67 | 🌐 Svelte | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/threlte/threlte?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/threlte/threlte) ⭐ 3,367 | 🐛 67 | 🌐 Svelte | 📅 2026-11-28
+    ](https://github.com/threlte/threlte) ⭐ 3,368 | 🐛 67 | 🌐 Svelte | 📅 2026-11-29
 
     Threlte is a component library for Svelte to build and render three.js scenes declaratively and state-driven in Svelte apps.<br>
 
     uses: [TypeScript], [Three.js], [Tailwind], [PostCSS], [Algolia], [Iconify]
 
 22. **[Component Party](https://component-party.dev)** 
-    \[[code](https://github.com/matschik/component-party.dev) ⭐ 3,347 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-27] 
+    \[[code](https://github.com/matschik/component-party.dev) ⭐ 3,348 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-27] 
     [ <img src="https://img.shields.io/github/stars/matschik/component-party.dev?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/matschik/component-party.dev) ⭐ 3,347 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-27
+    ](https://github.com/matschik/component-party.dev) ⭐ 3,348 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-27
 
     Side-by-side comparison of component syntax across JS frameworks like Svelte, React, Vue, Angular, Solid and Qwik, from reactivity to lifecycle to forms.<br>
 
     uses: [TypeScript], [Tailwind], [Shiki], [Iconify], [Playwright]
 
 23. **[StemRoller](https://stemroller.com)** 
-    \[[code](https://github.com/stemrollerapp/stemroller) ⭐ 3,201 | 🐛 10 | 🌐 Svelte | 📅 2026-06-30] 
+    \[[code](https://github.com/stemrollerapp/stemroller) ⭐ 3,202 | 🐛 10 | 🌐 Svelte | 📅 2026-06-30] 
     [ <img src="https://img.shields.io/github/stars/stemrollerapp/stemroller?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/stemrollerapp/stemroller) ⭐ 3,201 | 🐛 10 | 🌐 Svelte | 📅 2026-06-30
+    ](https://github.com/stemrollerapp/stemroller) ⭐ 3,202 | 🐛 10 | 🌐 Svelte | 📅 2026-06-30
 
     Isolate vocals, drums, bass, and other instrumental stems from any song<br>
 
@@ -253,18 +253,18 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [Vercel], [MarkedJS], [TypeScript], [PNPM], [sanitize-html]
 
 27. **[Svelte Commerce](https://arialshop.com)** 
-    \[[code](https://github.com/itswadesh/svelte-commerce) ⭐ 1,833 | 🐛 1 | 🌐 Svelte | 📅 2026-11-28] 
+    \[[code](https://github.com/itswadesh/svelte-commerce) ⭐ 1,832 | 🐛 1 | 🌐 Svelte | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/itswadesh/svelte-commerce?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/itswadesh/svelte-commerce) ⭐ 1,833 | 🐛 1 | 🌐 Svelte | 📅 2026-11-28
+    ](https://github.com/itswadesh/svelte-commerce) ⭐ 1,832 | 🐛 1 | 🌐 Svelte | 📅 2026-11-29
 
     Headless, Authentication, Cart & Checkout, TailwindCSS, Server Rendered, Proxy + API Integrated, Animations, Stores, Lazy Loading, Loading Indicators, Carousel, Instant Search, Faceted Filters, TypeScript, Open Source, MIT license. 1 command deploy to your own server, 1 click deploy to Netlify/Vercel.<br>
 
     uses: [Vercel], [Tailwind], [TypeScript], [svelte-toasts], [PostCSS], [cssnano]
 
 28. **[editable-website](https://editable.website)** 
-    \[[code](https://github.com/michael/editable) ⭐ 1,805 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-26] 
+    \[[code](https://github.com/michael/editable) ⭐ 1,805 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/michael/editable?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/michael/editable) ⭐ 1,805 | 🐛 43 | 🌐 TypeScript | 📅 2026-11-26
+    ](https://github.com/michael/editable) ⭐ 1,805 | 🐛 45 | 🌐 TypeScript | 📅 2026-11-29
 
     A SvelteKit template for building CMS-free editable websites.<br>
 
@@ -280,18 +280,18 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [D3], [GitHub Pages], [JSDoc], [Mocha], [Underscore]
 
 30. **[Cryptgeon](https://cryptgeon.org)** 
-    \[[code](https://github.com/cupcakearmy/cryptgeon/blob/-/packages/frontend) ⭐ 1,579 | 🐛 22 | 🌐 Svelte | 📅 2026-10-20] 
+    \[[code](https://github.com/cupcakearmy/cryptgeon/blob/-/packages/frontend) ⭐ 1,581 | 🐛 22 | 🌐 Svelte | 📅 2026-10-20] 
     [ <img src="https://img.shields.io/github/stars/cupcakearmy/cryptgeon?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/cupcakearmy/cryptgeon) ⭐ 1,579 | 🐛 22 | 🌐 Svelte | 📅 2026-10-20
+    ](https://github.com/cupcakearmy/cryptgeon) ⭐ 1,581 | 🐛 22 | 🌐 Svelte | 📅 2026-10-20
 
     A secure, open source notes and file sharing service inspired by PrivNote written in Rust & Svelte.<br>
 
     uses: [svelte-intl-precompile], [sanitize-html]
 
 31. **[gpx.studio](https://gpx.studio)** 
-    \[[code](https://github.com/gpxstudio/gpx.studio/tree/main/website) ⭐ 1,273 | 🐛 90 | 🌐 MDX | 📅 2026-11-24] 
+    \[[code](https://github.com/gpxstudio/gpx.studio/tree/main/website) ⭐ 1,273 | 🐛 90 | 🌐 MDX | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/gpxstudio/gpx.studio?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/gpxstudio/gpx.studio) ⭐ 1,273 | 🐛 90 | 🌐 MDX | 📅 2026-11-24
+    ](https://github.com/gpxstudio/gpx.studio) ⭐ 1,273 | 🐛 90 | 🌐 MDX | 📅 2026-11-29
 
     Online route planner and GPX editor. Draw, merge, split and clean up tracks on a map, with elevation profiles and 3D terrain, in many languages.<br>
 
@@ -307,18 +307,18 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [TypeScript], [PNPM], [tRPC-SvelteKit], [Prisma], [Tailwind], [Octokit]
 
 33. **[Syntax.fm](https://syntax.fm)** 
-    \[[code](https://github.com/syntaxfm/website) ⭐ 1,216 | 🐛 67 | 🌐 Svelte | 📅 2026-11-27] 
+    \[[code](https://github.com/syntaxfm/website) ⭐ 1,216 | 🐛 68 | 🌐 Svelte | 📅 2026-11-27] 
     [ <img src="https://img.shields.io/github/stars/syntaxfm/website?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/syntaxfm/website) ⭐ 1,216 | 🐛 67 | 🌐 Svelte | 📅 2026-11-27
+    ](https://github.com/syntaxfm/website) ⭐ 1,216 | 🐛 68 | 🌐 Svelte | 📅 2026-11-27
 
     Website of the Syntax web development podcast, with every episode, show notes, transcripts, a custom audio player and search.<br>
 
     uses: [TypeScript], [Prisma], [Vercel], [Sentry], [rehype], [remark], [Playwright], [Vitest]
 
 34. **[Kagi Kite](https://news.kagi.com)** 
-    \[[code](https://github.com/kagisearch/kite-public) ⭐ 1,104 | 🐛 47 | 🌐 Svelte | 📅 2026-11-25] 
+    \[[code](https://github.com/kagisearch/kite-public) ⭐ 1,108 | 🐛 47 | 🌐 Svelte | 📅 2026-11-25] 
     [ <img src="https://img.shields.io/github/stars/kagisearch/kite-public?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/kagisearch/kite-public) ⭐ 1,104 | 🐛 47 | 🌐 Svelte | 📅 2026-11-25
+    ](https://github.com/kagisearch/kite-public) ⭐ 1,108 | 🐛 47 | 🌐 Svelte | 📅 2026-11-25
 
     Kagi's news app. Groups stories from many sources into daily, AI-summarized events per category, with maps, timelines and translations.<br>
 
@@ -342,7 +342,16 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
 
     uses: [Changesets], [MDsveX], [PostCSS], [PNPM], [Turbo]
 
-37. **[Houdini GraphQL](https://houdinigraphql.com)** 
+37. **[OpenPost](https://openpo.st)** 
+    \[[code](https://github.com/getopenpost/openpost/tree/main/apps/web) ⭐ 990 | 🐛 3 | 🌐 Go | 📅 2026-11-29] 
+    [ <img src="https://img.shields.io/github/stars/getopenpost/openpost?logo=github" alt="GitHub stars" valign="middle">
+    ](https://github.com/getopenpost/openpost) ⭐ 990 | 🐛 3 | 🌐 Go | 📅 2026-11-29
+
+    Self-hosted social media scheduler with an MCP server, CLI, and API.<br>
+
+    uses: [SvelteKit], [Go], [TypeScript], [Tailwind], [PNPM], [Docker], [SQLite], [PostgreSQL], [Playwright]
+
+38. **[Houdini GraphQL](https://houdinigraphql.com)** 
     \[[code](https://github.com/HoudiniGraphQL/houdini) ⭐ 983 | 🐛 5 | 🌐 Go | 📅 2026-10-25] 
     [ <img src="https://img.shields.io/github/stars/HoudiniGraphQL/houdini?logo=github" alt="GitHub stars" valign="middle">
     ](https://github.com/HoudiniGraphQL/houdini) ⭐ 983 | 🐛 5 | 🌐 Go | 📅 2026-10-25
@@ -350,15 +359,6 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     Documentation site for Houdini.<br>
 
     uses: [Astro], [PNPM], [TypeScript], [Tailwind]
-
-38. **[OpenPost](https://openpo.st)** 
-    \[[code](https://github.com/getopenpost/openpost/tree/main/apps/web) ⭐ 975 | 🐛 3 | 🌐 Go | 📅 2026-11-28] 
-    [ <img src="https://img.shields.io/github/stars/getopenpost/openpost?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/getopenpost/openpost) ⭐ 975 | 🐛 3 | 🌐 Go | 📅 2026-11-28
-
-    Self-hosted social media scheduler with an MCP server, CLI, and API.<br>
-
-    uses: [SvelteKit], [Go], [TypeScript], [Tailwind], [PNPM], [Docker], [SQLite], [PostgreSQL], [Playwright]
 
 39. **[tRPC-SvelteKit](https://icflorescu.github.io/trpc-sveltekit)** 
     \[[code](https://github.com/icflorescu/trpc-sveltekit) ⭐ 833 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14] 
@@ -370,9 +370,9 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [TypeScript], [tRPC]
 
 40. **[Scientific Diagrams](https://diagrams.janosh.dev)** 
-    \[[code](https://github.com/janosh/diagrams) ⭐ 717 | 🐛 0 | 🌐 Typst | 📅 2026-11-21] 
+    \[[code](https://github.com/janosh/diagrams) ⭐ 717 | 🐛 0 | 🌐 Typst | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/janosh/diagrams?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/janosh/diagrams) ⭐ 717 | 🐛 0 | 🌐 Typst | 📅 2026-11-21
+    ](https://github.com/janosh/diagrams) ⭐ 717 | 🐛 0 | 🌐 Typst | 📅 2026-11-29
 
     100+ MIT-licensed scientific diagrams created with CeTZ (Typst) and/or TikZ (LaTeX). Mostly about physics, chemistry, and machine learning.<br>
 
@@ -451,18 +451,18 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [Playwright], [Vitest], [Iconify], [MarkedJS], [TypeScript], [PNPM], [Pocketbase], [Vercel], [Tailwind]
 
 49. **[ASM Editor](https://asm-editor.specy.app)** 
-    \[[code](https://github.com/Specy/asm-editor) ⭐ 408 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-23] 
+    \[[code](https://github.com/Specy/asm-editor) ⭐ 409 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-23] 
     [ <img src="https://img.shields.io/github/stars/Specy/asm-editor?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/Specy/asm-editor) ⭐ 408 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-23
+    ](https://github.com/Specy/asm-editor) ⭐ 409 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-23
 
     A modern webapp to write, run and learn M68K assembly code.<br>
 
     uses: [TypeScript], [Sass], [Monaco], [WASM]
 
 50. **[Svelte Widgets](https://svelte-widgets.janosh.dev)** 
-    \[[code](https://github.com/janosh/svelte-widgets) ⭐ 387 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28] 
+    \[[code](https://github.com/janosh/svelte-widgets) ⭐ 387 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/janosh/svelte-widgets?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/janosh/svelte-widgets) ⭐ 387 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28
+    ](https://github.com/janosh/svelte-widgets) ⭐ 387 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29
 
     Keyboard-friendly, accessible Svelte components — MultiSelect, Toc, Masonry, CommandMenu, and more.<br>
 
@@ -478,27 +478,27 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [TypeScript], [pre-commit], [D3], [svelte-widgets], [Vitest], [Playwright], [PNPM], [jsdom], [GitHub Pages]
 
 52. **[Svelte.dev](https://svelte.dev)** 
-    \[[code](https://github.com/sveltejs/svelte.dev) ⭐ 337 | 🐛 172 | 🌐 Svelte | 📅 2026-11-28] 
+    \[[code](https://github.com/sveltejs/svelte.dev) ⭐ 337 | 🐛 172 | 🌐 Svelte | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/sveltejs/svelte.dev?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/sveltejs/svelte.dev) ⭐ 337 | 🐛 172 | 🌐 Svelte | 📅 2026-11-28
+    ](https://github.com/sveltejs/svelte.dev) ⭐ 337 | 🐛 172 | 🌐 Svelte | 📅 2026-11-29
 
     Cybernetically enhanced web apps.<br>
 
     uses: [CodeMirror], [Mapbox], [Docker]
 
 53. **[Significa.co](https://significa.co)** 
-    \[[code](https://github.com/significa/significa.co) ⭐ 318 | 🐛 11 | 🌐 Svelte | 📅 2026-11-24] 
+    \[[code](https://github.com/significa/significa.co) ⭐ 319 | 🐛 11 | 🌐 Svelte | 📅 2026-11-24] 
     [ <img src="https://img.shields.io/github/stars/significa/significa.co?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/significa/significa.co) ⭐ 318 | 🐛 11 | 🌐 Svelte | 📅 2026-11-24
+    ](https://github.com/significa/significa.co) ⭐ 319 | 🐛 11 | 🌐 Svelte | 📅 2026-11-24
 
     Product Design and Development agency website, built with SvelteKit.<br>
 
     uses: [TypeScript], [Vercel], [Tailwind], [AWS], [DynamoDB], [Notion], [Storyblok], [Matter.js], [Plausible]
 
 54. **[SvelteKit Embed](https://sveltekit-embed.vercel.app)** 
-    \[[code](https://github.com/spences10/sveltekit-embed) ⭐ 239 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-28] 
+    \[[code](https://github.com/spences10/sveltekit-embed) ⭐ 239 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/spences10/sveltekit-embed?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/spences10/sveltekit-embed) ⭐ 239 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-28
+    ](https://github.com/spences10/sveltekit-embed) ⭐ 239 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-29
 
     SvelteKit embed components for YouTube, Vimeo, Twitter, Spotify, SoundCloud, StackBlitz, CodePen, AnchorFM, Simple Cast and more.<br>
 
@@ -514,9 +514,9 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [TypeScript], [Playwright], [PostCSS], [Tailwind], [Release It], [Vercel]
 
 56. **[Hexapipes](https://hexapipes.vercel.app)** 
-    \[[code](https://github.com/gereleth/hexapipes) ⭐ 220 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-22] 
+    \[[code](https://github.com/gereleth/hexapipes) ⭐ 220 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/gereleth/hexapipes?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/gereleth/hexapipes) ⭐ 220 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-22
+    ](https://github.com/gereleth/hexapipes) ⭐ 220 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-29
 
     Browser game where the goal is to correctly line up pipes placed on hexagonal puzzle pieces.<br>
 
@@ -532,9 +532,9 @@ Awesome examples of SvelteKit in the wild. Visit **[awesome-sveltekit.janosh.dev
     uses: [GitHub Pages], [Cloudflare Pages], [Netlify]
 
 58. **[Svead](https://svead.pages.dev)** 
-    \[[code](https://github.com/spences10/svead) ⭐ 116 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-28] 
+    \[[code](https://github.com/spences10/svead) ⭐ 116 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-29] 
     [ <img src="https://img.shields.io/github/stars/spences10/svead?logo=github" alt="GitHub stars" valign="middle">
-    ](https://github.com/spences10/svead) ⭐ 116 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-28
+    ](https://github.com/spences10/svead) ⭐ 116 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-29
 
     Svead 🍺, a component that allows you to set head meta information, canonical, title, Twitter and Facebook Open Graph tags, and schema.org data.<br>
 
@@ -875,4 +875,4 @@ A good place to discover influential Svelte projects (not necessarily SvelteKit)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
